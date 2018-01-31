@@ -15,5 +15,13 @@ Notes on how we created the environment for `jwql`
 7. Add statement and end of `.bashrc` to activate `jwqldev` upon login
 8. Install any additional packages that are needed (e.g. `numpy`, `astropy`, etc.)
 
-Next time:
-   Show how to export environment to a yaml file 
+How to export environment to a yaml file (see conda user guide)
+1. Log into virtual machine
+2. Log into administrative account
+3. activate the environment jwqldev
+4. conda env export > environment.yml
+environment.yml contains a list of packages and versions of everything in the environment
+5. To create this environment on a difference machine:
+   conda env create -f environment.yml
+   In this case, note that the environment will have the same name as the original environment
+6. Eventually create this environment file and save in repo along side the code
