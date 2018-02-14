@@ -11,11 +11,11 @@ Following that, any changes you want to eventually make to the master branch sho
 3. Ensure that the personal fork is pointing to the `upstream` `spacetelescope/jwql` repository with `git remote add upstream https://github.com/spacetelescope/jwql.git`
 
 4. Create a branch on the cloned personal fork to develop software changes on:
-    1. `git branch <branchname>`
-    2. `git checkout <branchname>`
+    1. `git branch <branchname>` - you only need to do this when you first create your branch. 
+    2. `git checkout <branchname>` - you can use this command to switch back and forth between existing branches.
     3. Perform local software changes using the nominal `git add`/`git commit -m` cycle. 
-       1. Quick review of this: `git status` allows you to see which files have changed. 
-       2. `git add <new or changed files>`
+       1. `git status` -  allows you to see which files have changed. 
+       2. `git add <new or changed files you want to commit>`
        3. `git commit -m 'Explanation of changes you've done with these files'`
 
 5. Push the branch to the GitHub repository for the personal fork - this will deliver all committed changes to the branch version on the web which makes it accessible to other team members. The following are the commands to do this:
