@@ -1,4 +1,8 @@
-The best method for contributing software to the `jwql` project is a workflow that involves forking the `jwql` repository, developing changes on branches, and opening pull requests through GitHub.  The workflow is outlined below:
+The best method for contributing software to the `jwql` project is a workflow that involves forking the `jwql` repository, developing changes on personal branches, and opening pull requests through GitHub.  
+
+The first question you will have to figure out is whether you should open an issue for this update - if you think that this change will be solving a significant problem or add a significant enhancement to the project then it would be advantageous to open an issue ticket [here](https://github.com/spacetelescope/jwql/issues). This will allow both individuals and the team as a whole to keep track of the project and our progress as we go. 
+
+Following that, any changes you want to eventually make to the master branch should be done through the workflow  where you create a fork and work on your own branch before submitting those changes to be reviewed through a pull request. Instructions on how to do those things can be found below: 
 
 1. Create a personal fork of the `jwql` repository by visiting the [`spacetelescope` repository](https://github.com/spacetelescope/jwql) and clicking the `Fork` button.
 
@@ -9,20 +13,25 @@ The best method for contributing software to the `jwql` project is a workflow th
 4. Create a branch on the cloned personal fork to develop software changes on:
     1. `git branch <branchname>`
     2. `git checkout <branchname>`
-    3. Perform local software changes using the nominal `git add`/`git commit` cycle.
+    3. Perform local software changes using the nominal `git add`/`git commit -m` cycle. 
+       1. Quick review of this: `git status` allows you to see which files have changed. 
+       2. `git add <new or changed files>`
+       3. `git commit -m 'Explanation of changes you've done with these files'`
 
-5. Push the branch to the GitHub repository for the personal fork:
-    1. `git push origin <branchname>`
+5. Push the branch to the GitHub repository for the personal fork - this will deliver all committed changes to the branch version on the web which makes it accessible to other team members. The following are the commands to do this:
+    1. `git push origin <branchname>` for your first push, or
+    2. `git push <branchname>` will also work after the first push of your branch. 
 
-6. On the `spacetelescope` `jwql` GitHub repository, create a pull request with the base fork pointing to `spacetelescope:master` and the `head` fork pointing to the branch on your personal fork (i.e. `username:branchname`).  Note that if the branch is still under heavy development, you can put `WIP:` at the beginning of the pull request title to signify that the pull request is still a work in progress.  
+6. On the `spacetelescope` `jwql` [GitHub repository](https://github.com/spacetelescope/jwql), create a pull request - there is a button for that on the previous linked page.  You will want to set the base fork pointing to `spacetelescope:master` and the `head` fork pointing to the branch on your personal fork (i.e. `username:branchname`).  Note that if the branch is still under heavy development, you can put `WIP:` at the beginning of the pull request title to signify that the pull request is still a work in progress (i.e. `WIP: Example Pull Request Title`).
 
 7. Assign the pull request a reviewer, selecting a member of the `jwql` team.  They will review your pull request and either accept the request and merge, or ask for additional changes.
 
-8. Iterate on additional changes if necessary.
+8. Iterate with your reviewer(s) on additional changes if necessary. This will involve addressing any comments on your pull request which can be found on this [webpage](https://github.com/spacetelescope/jwql/pulls). 
+*You may end up iterating over steps 4.ii, 4.iii and 5.ii several times while working with your reviewer - do not despair.* 
 
-9. Once the pull request has been accepted and merged, you can delete the local branch with `git branch -d <branchname>`.
+9. Once the pull request has been accepted and merged, you can delete your local branch with `git branch -d <branchname>`.
 
-10. You can keep a personal fork up-to-date with the `spacetelescope/jwql` fork by fetching and rebasing with the `upstream` remote:
+10. If you wish to, you can keep a personal fork up-to-date with the `spacetelescope/jwql` fork by fetching and rebasing with the `upstream` remote:
     1. `git checkout master`
     2. `git fetch upstream master`
     3. `git rebase upstream/master`
