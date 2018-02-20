@@ -2,11 +2,11 @@ The best method for contributing software to the `jwql` project is a workflow th
 
 The first question you will have to figure out is whether you should open an issue for this update - if you think that this change will be solving a significant problem or add a significant enhancement to the project then it would be advantageous to open an issue ticket [here](https://github.com/spacetelescope/jwql/issues). This will allow both individuals and the team as a whole to keep track of the project and our progress as we go. 
 
-Following that, any changes you want to eventually make to the master branch should be done through the workflow  where you create a fork and work on your own branch before submitting those changes to be reviewed through a pull request. Instructions on how to do those things can be found below: 
+Following that, any changes that you want to eventually make to the `master` branch should be done through the workflow  where you create a fork and work on your own branch before submitting those changes to be reviewed through a pull request. Instructions on how to do those things can be found below: 
 
 1. Create a personal fork of the `jwql` repository by visiting the [`spacetelescope` repository](https://github.com/spacetelescope/jwql) and clicking the `Fork` button.
 
-2. Make a local copy of your personal fork by cloning the repository (e.g. `git clone https://github.com/username/jwql.git`).
+2. Make a local copy of your personal fork by cloning the repository (e.g. `git clone https://github.com/username/jwql.git`, found by clicking the green "clone or download" button.)
 
 3. Ensure that the personal fork is pointing to the `upstream` `spacetelescope/jwql` repository with `git remote add upstream https://github.com/spacetelescope/jwql.git`
 
@@ -22,7 +22,7 @@ Following that, any changes you want to eventually make to the master branch sho
     1. `git push origin <branchname>` for your first push, or
     2. `git push <branchname>` will also work after the first push of your branch. 
 
-6. On the `spacetelescope` `jwql` [GitHub repository](https://github.com/spacetelescope/jwql), create a pull request - there is a button for that on the previous linked page.  You will want to set the base fork pointing to `spacetelescope:master` and the `head` fork pointing to the branch on your personal fork (i.e. `username:branchname`).  Note that if the branch is still under heavy development, you can put `WIP:` at the beginning of the pull request title to signify that the pull request is still a work in progress (i.e. `WIP: Example Pull Request Title`).
+6. On the `spacetelescope` `jwql` [GitHub repository](https://github.com/spacetelescope/jwql), create a pull request - there is a button for that on the previous linked page.  You will want to set the base fork pointing to `spacetelescope:master` and the `head` fork pointing to the branch on your personal fork (i.e. `username:branchname`).  Note that if the branch is still under heavy development, you can put `WIP:` at the beginning of the pull request title to signify that the pull request is still a work in progress (i.e. `WIP: Example Pull Request Title`).  Not until the `WIP:` tag is explicitly removed will the pull request be deemed 'mergable'. 
 
 7. Assign the pull request a reviewer, selecting a member of the `jwql` team.  They will review your pull request and either accept the request and merge, or ask for additional changes.
 
