@@ -1,16 +1,16 @@
 The best method for contributing software to the `jwql` project is a workflow that involves forking the `jwql` repository, developing changes on personal branches, and opening pull requests through GitHub.  
 
-The first question you will have to figure out is whether you should open an issue for this update - if you think that this change will be solving a significant problem or add a significant enhancement to the project then it would be advantageous to open an issue ticket [here](https://github.com/spacetelescope/jwql/issues). This will allow both individuals and the team as a whole to keep track of the project and our progress as we go. 
+The first question you will have to figure out is whether you should open an issue for this update - if you think that this change will be solving a significant problem or add a significant enhancement to the project then it would be advantageous to open an issue ticket [here](https://github.com/spacetelescope/jwql/issues). This will allow both individuals and the team as a whole to keep track of the project and our progress as we go. Any appropriate individuals should be assigned to the issue, and a label(s) should be tagged.
 
 Following that, any changes that you want to eventually make to the `master` branch should be done through the workflow  where you create a fork and work on your own branch before submitting those changes to be reviewed through a pull request. Instructions on how to do those things can be found below: 
 
-1. Create a personal fork of the `jwql` repository by visiting the [`spacetelescope` repository](https://github.com/spacetelescope/jwql) and clicking the `Fork` button.
+1. Create a personal fork of the `jwql` repository by visiting the [`spacetelescope` repository](https://github.com/spacetelescope/jwql) and clicking the `Fork` button.  Note that this only has to be done once.
 
-2. Make a local copy of your personal fork by cloning the repository (e.g. `git clone https://github.com/username/jwql.git`, found by clicking the green "clone or download" button.)
+2. Make a local copy of your personal fork by cloning the repository (e.g. `git clone https://github.com/username/jwql.git`, found by clicking the green "clone or download" button.).  Note that, unless you explicitly delete your clone of the fork, this only has to be done once.
 
-3. Ensure that the personal fork is pointing to the `upstream` `spacetelescope/jwql` repository with `git remote add upstream https://github.com/spacetelescope/jwql.git`
+3. Ensure that the personal fork is pointing to the `upstream` `spacetelescope/jwql` repository with `git remote add upstream https://github.com/spacetelescope/jwql.git`.  Note that this only has to be done once.
 
-4. Create a branch on the cloned personal fork to develop software changes on:
+4. Create a branch on the cloned personal fork to develop software changes on.  Branch names should be short but descriptive (e.g. `new-database-table` or `fix-ingest-algorithm`) and not too generic (e.g. `bug-fix`).  Also consistent use of hyphens is encouraged.
     1. `git branch <branchname>` - you only need to do this when you first create your branch. 
     2. `git checkout <branchname>` - you can use this command to switch back and forth between existing branches.
     3. Perform local software changes using the nominal `git add`/`git commit -m` cycle. 
