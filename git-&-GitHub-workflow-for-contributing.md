@@ -31,7 +31,17 @@ Following that, any changes that you want to eventually make to the `master` bra
 
 9. Once the pull request has been accepted and merged, you can delete your local branch with `git branch -d <branchname>`.
 
-10. If you wish to, you can keep a personal fork up-to-date with the `spacetelescope/jwql` fork by fetching and rebasing with the `upstream` remote:
-    1. `git checkout master`
-    2. `git fetch upstream master`
-    3. `git rebase upstream/master`
+### Keeping your fork updated
+If you wish to, you can keep a personal fork up-to-date with the `spacetelescope/jwql` fork by fetching and rebasing with the `upstream` remote:
+1. `git checkout master`
+2. `git fetch upstream master`
+3. `git rebase upstream/master`
+
+### Collaborating on someone else's fork
+Users can contribute to another user's personal fork by adding a `remote` that points to their fork and using the nominal forking workflow, e.g.:
+
+1. `git remote add <username> <remote URL>`
+2. `git fetch <username>`
+3. `git checkout -b <branchname> <username>/<branchname>`
+4. Make some changes (i.e. `add/commit` cycle)
+5. `git push <username> <branchname>`
