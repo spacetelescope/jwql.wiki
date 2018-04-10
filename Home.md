@@ -4,3 +4,4 @@ Welcome to the `jwql` wiki!
 - [Environment Installation](Environment-Installation)
 - [Useful Links](Useful-Links)
 - [Web Application](Web-Application)
+- [Configuration File](Config-file)
