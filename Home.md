@@ -5,3 +5,4 @@ Welcome to the `jwql` wiki!
 - [Useful Links](Useful-Links)
 - [Web Application](Web-Application)
 - [Configuration File](Config-file)
+- [Feature Requests](Feature-Requests)
