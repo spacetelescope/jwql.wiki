@@ -1,0 +1,1 @@
+Here is where the information on what our logging function is for and the best practices with using it. To be written. 
