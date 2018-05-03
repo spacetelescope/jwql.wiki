@@ -25,7 +25,7 @@ Then, above the `main()' function of your script you need to add the log fail an
 @log_fail
 @log_info 
 this_is_my_module_main():
-...
+    ...
 ```
 
 Lastly, you need to place some config and logging calls in the end portion as well:
