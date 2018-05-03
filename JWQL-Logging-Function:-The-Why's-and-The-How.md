@@ -1,5 +1,5 @@
-# What is logging_functions.py and why should I use it?
-[Logging_functions.py] is a module that will allow us to automatically log the execution of any script it is implemented in. 
+# What is `logging_functions.py` and why should I use it?
+`logging_functions.py` is a module that will allow us to automatically log the execution of any script it is implemented in. 
 
 This is useful for tracking the use of and successfulness of our modules. It can also be useful in updating and trouble-shooting scripts as well while we are developing them. 
 
@@ -14,9 +14,9 @@ The following information will be tracked in the log file:
 At the top of your script you will need to import the various logging functions like thus: 
 ```
 import logging
-from logging.logging_functions import configure_logging
-from logging.logging_functions import log_info
-from logging.logging_functions import log_fail
+from jwql.logging.logging_functions import configure_logging
+from jwql.logging.logging_functions import log_info
+from jwql.logging.logging_functions import log_fail
 ```
 
 Then, above the `main()' function of your script you need to add the log fail and log info decorators like such: 
@@ -24,7 +24,7 @@ Then, above the `main()' function of your script you need to add the log fail an
 ```
 @log_fail
 @log_info 
-this_is_my_module_main():
+def this_is_my_module_main():
     ...
 ```
 
@@ -35,7 +35,6 @@ if __name__ == '__main__':
 
     module = os.path.basename(__file__).strip('.py')
     configure_logging(module)
-    logging.getLogger(module)
 
     this_is_my_module_main()
 ```
@@ -64,12 +63,11 @@ logging.info('Finished with the list')
 
 
 # Where will I find my log files? 
-The log files will be available in `/grp/jwst/ins/jwql/logs/dev/<module>/<module_log_filename>` if you are running the script from your personal account. 
+The log files will be available in `/grp/jwst/ins/jwql/logs/<prod_or_dev>/<module>/<module_log_filename>`.  The `prod/` directory stores logs for modules executed in production, while the `dev/` directory stores logs from modules executed from your personal account. 
 
-Once we have our production server up and running then whenever that is running the script you will find the current log files in `/grp/jwst/ins/jwql/logs/<module>/<module_log_filename>`. 
 
 # Why isn't it working? Some basic trouble-shooting:
-1. Does your module have a folder in `/grp/jwst/ins/jwql/logs/dev/` or `/grp/jwst/ins/jwql/logs/`? Are the permissions for that folder open? 
+1. Does your module have a folder in `/grp/jwst/ins/jwql/logs/dev/` or `/grp/jwst/ins/jwql/logs/prod/`? Are the permissions for that folder open? 
 
 2. Did you place the decorators in the proper location? They need to be attached to your main function that runs your script by being place just above that. 
 
