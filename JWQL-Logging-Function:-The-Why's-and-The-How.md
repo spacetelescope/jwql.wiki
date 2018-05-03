@@ -64,7 +64,9 @@ logging.info('Finished with the list')
 
 
 # Where will I find my log files? 
-The log files will be available in `/grp/jwst/ins/jwql/logs/dev/<module>/<module_log_filename>` if you are running the script from your personal account. Once we have our production server up and running then whenever that is running the script you will find the current log files in `/grp/jwst/ins/jwql/logs/<module>/<module_log_filename>`. 
+The log files will be available in `/grp/jwst/ins/jwql/logs/dev/<module>/<module_log_filename>` if you are running the script from your personal account. 
+
+Once we have our production server up and running then whenever that is running the script you will find the current log files in `/grp/jwst/ins/jwql/logs/<module>/<module_log_filename>`. 
 
 # Why isn't it working? Some basic trouble-shooting:
 1. Does your module have a folder in `/grp/jwst/ins/jwql/logs/dev/` or `/grp/jwst/ins/jwql/logs/`? Are the permissions for that folder open? 
