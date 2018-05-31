@@ -7,3 +7,4 @@ Welcome to the `jwql` wiki!
 - [Configuration File](Config-file)
 - [Feature Requests](Feature-Requests)
 - [Logging](https://github.com/spacetelescope/jwql/wiki/JWQL-Logging-Function:-The-Why's-and-The-How)
+- [Adding Sphinx API Documentation](Adding-Sphinx-API-Documentation)
