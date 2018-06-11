@@ -24,7 +24,7 @@ Following that, any changes that you want to eventually make to the `master` bra
 
 6. On the `spacetelescope` `jwql` [GitHub repository](https://github.com/spacetelescope/jwql), create a pull request - there is a button for that on the previous linked page.  You will want to set the base fork pointing to `spacetelescope:master` and the `head` fork pointing to the branch on your personal fork (i.e. `username:branchname`).  Note that if the branch is still under heavy development, you can put `WIP:` at the beginning of the pull request title to signify that the pull request is still a work in progress (i.e. `WIP: Example Pull Request Title`).  Not until the `WIP:` tag is explicitly removed will the pull request be deemed 'mergable'. 
 
-7. Assign the pull request a reviewer, selecting a member of the `jwql` team.  They will review your pull request and either accept the request and merge, or ask for additional changes.
+7. Assign the pull request a reviewer, selecting a member of the `jwql` team (preferably @bourque or @saogaz).  They will review your pull request and either accept the request and merge, or ask for additional changes.
 
 8. Iterate with your reviewer(s) on additional changes if necessary. This will involve addressing any comments on your pull request which can be found on this [webpage](https://github.com/spacetelescope/jwql/pulls). 
 *You may end up iterating over steps 4.ii, 4.iii and 5.ii several times while working with your reviewer - do not despair.* 
