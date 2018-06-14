@@ -1,4 +1,4 @@
-In pull requests that introduces new modules, it is important to include `sphinx` documentation as part of the PR.  To do this, simply add a `.rst` file to the `jwql/docs/source/` directory named `<module_name>.rst`.  This file should look something like this:
+In pull requests that introduces new modules, it is important to include `sphinx` documentation as part of the PR.  To do this, simply add (or edit, if it already exists), a `.rst` file to the `jwql/docs/source/` directory named `<module_name>.rst`.  This file should look something like this:
 
 ```rst
 ***********
