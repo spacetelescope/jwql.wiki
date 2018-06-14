@@ -10,7 +10,7 @@ module_name
     :undoc-members:
 ```
 
-Additionally, include a pointer to the new `.rst` file in the `jwql/source/index.rst` file under the `API documentation` section, for example:
+Additionally, if it doesn't already exist, include a pointer to the new `.rst` file in the `jwql/source/index.rst` file under the `API documentation` section, for example:
 
 ```rst
 API documentation
