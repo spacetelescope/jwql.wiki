@@ -1,0 +1,1 @@
+* **Conventions for JWST instrument names and program identifier**: We should agree on how we refer to JWST instrument names (e.g. 'nircam' vs 'NIRCAM' vs 'NIRCam') and program IDs (e.g. string versus int).
