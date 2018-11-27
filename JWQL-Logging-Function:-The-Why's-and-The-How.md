@@ -7,7 +7,8 @@ The following information will be tracked in the log file:
 - Environment information from the system that ran the script. 
 - A timestamped logging of anything produced by the script. 
 - Error tracebacks in the event the script crashes. 
-- Elasped CPU and Real Time tracking of the scripts.  
+- Elapsed CPU and Real Time tracking of the scripts.   
+- Track how long a query takes to run.
 
 # How do I use it? 
 
