@@ -8,3 +8,4 @@ Welcome to the `jwql` wiki!
 - [Logging](https://github.com/spacetelescope/jwql/wiki/JWQL-Logging-Function:-The-Why's-and-The-How)
 - [Adding Sphinx API Documentation](Adding-Sphinx-API-Documentation)
 - [Suggestions and discussion items](Suggestions-and-discussion-items)
+- [Software Releases](Software-Releases)
