@@ -9,3 +9,4 @@ Welcome to the `jwql` wiki!
 - [Adding Sphinx API Documentation](Adding-Sphinx-API-Documentation)
 - [Suggestions and discussion items](Suggestions-and-discussion-items)
 - [Software Releases](Software-Releases)
+- [Web Server](Web-Server)
