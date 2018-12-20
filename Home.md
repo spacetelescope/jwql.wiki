@@ -10,3 +10,4 @@ Welcome to the `jwql` wiki!
 - [Suggestions and discussion items](Suggestions-and-discussion-items)
 - [Software Releases](Software-Releases)
 - [Web Server](Web-Server)
+- [Checklist for Contributors and Reviewers of Pull Requests](Checklist-for-Contributors-and-Reviewers)
