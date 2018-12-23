@@ -6,18 +6,33 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 
 #### Pertaining to the code:
 - Does the code conform to the [`pyql` Style Guide](https://github.com/spacetelescope/jwql/blob/master/style_guide/style_guide.md)?
+    - Use a linter like `pylint` to check for proper formatting.
 - Is any of the code functionality already available via native or third-party python libraries?
 - Does the code execute successfully?
+    - Check that the existing test suite passes.
+    - Check that any newly added functionality runs without errors.
+    - If modifying the web application, check that all pages and buttons work as expected.
 - Is the code documented and commented sufficiently such that it is easy to read and follow?
+    - Include docstrings for all new modules, classes, and functions.
+- Have all debugging print statements been removed?
+- Does the code make use of the `logging` module to document its processes?
+- Does the code make use of the `config.json` file to hide any sensitive data?
 - Does the code contain sufficient exception handling?
 - Does the code contain no deprecation warnings?
-- Does the code contain any necessary additions/changes to `docs/source/*.rst` files?
-- Does the code include any necessary new dependencies or dependency updates?
-- Does the code include any necessary unit tests?
+- Does the code include all necessary additions/changes to jwql.readthedocs.io (via `docs/source/*.rst` files)? See the [wiki](https://github.com/spacetelescope/jwql/wiki/Adding-Sphinx-API-Documentation) for instructions.
+- Does the code include all necessary new dependencies or dependency updates?
+    - Update `requirements.txt`
+    - Update `environment.yml`
+    - Update `setup.py`
+- Does the code include all necessary unit tests?
+    - Generate a coverage report with `pytest` to verify that new code is covered by tests.
 
 #### Pertaining to the pull request:
 
+- Is the PR excessively long and/or covers multiple issues? If so, consider breaking it up into multiple PRs.
 - Does the PR have a concise and descriptive title?
+- Does the PR link to and close the relevant issue?
+   - Pro tip: Including "Closes #n" in a PR will automatically close that issue when the PR is merged.
 - Does the PR have a sufficient description as to make it clear what the reasons for the changes are?
 - Is the PR merging into `upstream/master` from `user/branchname`?
 - Are you listed as an assignee to the PR?
@@ -41,6 +56,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the code execute successfully?
 - Does the code contain sufficient exception handling?
 - Does the code contain no deprecation warnings?
+- Does the code make use of the `config.json` file to hide any sensitive data?
 - Does the PR contain any necessary additions/changes to `docs/source/*.rst` files?
 - Does the PR include any necessary new dependencies or dependency updates?
 - Does the PR include any necessary unit tests?
