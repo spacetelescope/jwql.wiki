@@ -16,7 +16,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
     - Include docstrings for all new modules, classes, and functions.
 - Have all debugging print statements been removed?
 - Does the code make use of the `logging` module to document its processes?
-- Does the code make use of the `config.json` file to hide any sensitive data?
+- Does the code make use of the `config.json` file to hide any sensitive data?  See the [wiki](https://github.com/spacetelescope/jwql/wiki/Config-file) for instructions.
 - Does the code contain sufficient exception handling?
 - Does the code contain no deprecation warnings?
 - Does the code include all necessary additions/changes to jwql.readthedocs.io (via `docs/source/*.rst` files)? See the [wiki](https://github.com/spacetelescope/jwql/wiki/Adding-Sphinx-API-Documentation) for instructions.
