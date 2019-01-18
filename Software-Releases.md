@@ -1,11 +1,11 @@
 The `jwql` team performs a software "release" at the end of each sprint.  In this context, the term "release" means the following:
 
 1. Creating a new branch for changes related to the version release procedure
-2. Updated version number in `setup.py`
-3. Updated version numbers in `conf.py` of the `sphinx` docs
-4. Updated log in `CHANGES.rst`
-5. Open/review/merge a pull request with the release procedure changes
-6. Creation of a new tag/release on GitHub
+2. Updating the version number in `setup.py`
+3. Updating the version numbers in `conf.py` of the `sphinx` docs
+4. Updating the `CHANGES.rst` file
+5. Opening/reviewing/merging a pull request with the release procedure changes
+6. Creating of a new tag/release on GitHub
 
 Detailed instructions for performing a release are given below.
 
@@ -13,17 +13,17 @@ Detailed instructions for performing a release are given below.
 
 A new branch with the naming convention `release-x.y.z` should be opened, where `x.y.z` is the version number of the release (e.g. `0.16.1`).  This branch should be used for the changes described in the rest of this document.
 
-### 2. Update version number in `setup.py`
+### 2. Update the version number in `setup.py`
 
 The `VERSION` variable in `setup.py` should be updated to the new version number, using the `x.y.z` convention.
 
-### 3. Update version number in `conf.py`
+### 3. Update the version numbers in `conf.py`
 
-The `version` and `release` variables in `docs/source/conf.py` should be updated to the new version number, using the `x.y.z` convention
+The `version` and `release` variables in `docs/source/conf.py` should be updated to the new version number, using the `x.y` convention and `x.y.z` convention, respectively. 
 
-### 4. Update log in `CHANGES.rst`
+### 4. Update the `CHANGES.rst` file
 
-In `CHANGES.rst`, write a concise but detailed description of all of the notable changes that has occured since the last release.
+In `CHANGES.rst`, write a concise but detailed description of all of the notable changes that have occurred since the last release.
 
 ### 5. Open/review/merge a pull request with the release procedure changes
 
