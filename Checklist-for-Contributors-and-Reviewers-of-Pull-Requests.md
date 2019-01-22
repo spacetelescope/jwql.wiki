@@ -14,6 +14,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
     - If modifying the web application, check that all pages and buttons work as expected.
 - Is the code documented and commented sufficiently such that it is easy to read and follow?
     - Include docstrings for all new modules, classes, and functions.
+    - Include in-line comments to provide necessary context
 - Have all debugging print statements been removed?
 - Does the code make use of the `logging` module to document its processes?
 - Does the code make use of the `config.json` file to hide any sensitive data?  See the [wiki](https://github.com/spacetelescope/jwql/wiki/Config-file) for instructions.
