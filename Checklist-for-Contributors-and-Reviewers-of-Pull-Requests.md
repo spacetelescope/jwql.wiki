@@ -25,7 +25,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
     - Update `environment.yml`
     - Update `setup.py`
 - Does the code include all necessary unit tests?
-    - Generate a coverage report with `pytest` to verify that new code is covered by tests.
+    - To see where unit tests may be lacking, generate a coverage report with pytest to verify that new code is covered by tests (`pytest ./jwql/tests/ --self-contained-html --cov=./ --cov-report=html`).  The coverage report can be viewed by opening `jwql/tests/htmlcov/index.html` in a browser.
 
 #### Pertaining to the pull request:
 
