@@ -24,7 +24,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the code include all necessary new dependencies or dependency updates?
     - Update `requirements.txt`
     - Update `environment.yml`
-    - Update `setup.py`
+    - Update `setup.py` (only for any major new dependencies, and keep version requirements broad)
 - Does the code include all necessary unit tests?
     - To see where unit tests may be lacking, generate a coverage report with pytest to verify that new code is covered by tests (`pytest ./jwql/tests/ --self-contained-html --cov=./ --cov-report=html`).  The coverage report can be viewed by opening `jwql/tests/htmlcov/index.html` in a browser.
 
