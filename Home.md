@@ -1,13 +1,21 @@
-Welcome to the `jwql` wiki!
+## Welcome to the `jwql` wiki!
 
-- [`git` and GitHub workflow for contributing](git-&-GitHub-workflow-for-contributing)
+### Getting Started
 - [Environment Installation](Environment-Installation)
-- [Useful Links](Useful-Links)
-- [Web Application](Web-Application)
+- [`git` and GitHub workflow for contributing](git-&-GitHub-workflow-for-contributing)
 - [Configuration File](Config-file)
+
+### Resources for Developers
+- [Style Guide](Style-Guide)
 - [Logging](https://github.com/spacetelescope/jwql/wiki/JWQL-Logging-Function:-The-Why's-and-The-How)
 - [Adding Sphinx API Documentation](Adding-Sphinx-API-Documentation)
-- [Suggestions and discussion items](Suggestions-and-discussion-items)
 - [Software Releases](Software-Releases)
-- [Web Server](Web-Server)
 - [Checklist for Contributors and Reviewers of Pull Requests](Checklist-for-Contributors-and-Reviewers-of-Pull-Requests)
+
+### JWQL Web Application
+- [Web Application](Web-Application)
+- [Web Server](Web-Server)
+
+### Other Resources
+- [Useful Links](Useful-Links)
+- [Suggestions and discussion items](Suggestions-and-discussion-items)
