@@ -14,6 +14,7 @@
 
 ### JWQL Web Application
 - [Web Application](Web-Application)
+- [Running the Web App Locally](Running-the-web-app-locally)
 - [Web Server](Web-Server)
 
 ### Other Resources
