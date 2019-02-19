@@ -52,7 +52,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the Jenkins build pass?
 
 #### Pertaining to the code:
-- Does the code conform to the [`pyql` Style Guide](https://github.com/spacetelescope/jwql/blob/master/style_guide/style_guide.md)?
+- Does the code conform to the [`jwql` Style Guide](https://github.com/spacetelescope/jwql/blob/master/style_guide/style_guide.md)?
 - Is the code documented and commented sufficiently such that it is easy to read and follow?
 - Does the code execute successfully?
 - Does the code contain sufficient exception handling?
