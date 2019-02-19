@@ -1,3 +1,23 @@
+Following the download of the `jwql` package, contributors can then install the `jwql` `conda` environment via the `environment.yml` file, which contains all of the dependencies for the project.  First, one should ensure that their version of `conda` is up to date:
+
+```
+conda update conda
+```
+
+Next, one should activate the `base` environment:
+
+```
+source activate base
+```
+
+Lastly, one can create the `jwql` environment via the `environment.yml` file:
+
+```
+conda env create -f environment.yml
+```
+
+----------------------
+
 ### Notes on how we created the environment for `jwqldev`
 
 1. Log into virtual machine
