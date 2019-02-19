@@ -5,7 +5,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 ## Checklist of Contributors
 
 #### Pertaining to the code:
-- Does the code conform to the [`pyql` Style Guide](https://github.com/spacetelescope/jwql/blob/master/style_guide/style_guide.md)?
+- Does the code conform to the [`jwql` Style Guide](https://github.com/spacetelescope/jwql/blob/master/style_guide/style_guide.md)?
     - Use a linter like `pylint` to check for proper formatting.
 - Is any of the code functionality already available via native or third-party python libraries?
 - Does the code execute successfully?
