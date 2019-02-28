@@ -28,3 +28,13 @@ API documentation
 ```
 
 These changes to the repository should be committed and pushed as part of the pull request. 
+
+## Viewing the documentation locally
+
+Once you edit the `.rst` files, you will probably want to see what they would look like integrated into the documentation. You can build and view the docs locally with the following commands:
+```bash
+cd jwql/docs/
+make html
+open build/html/index.html
+```
+Note that you will need to re-`make` the files every time you edit them.
