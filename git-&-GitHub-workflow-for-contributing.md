@@ -26,6 +26,12 @@ Following that, any changes that you want to eventually make to the `master` bra
        2. `git add <new or changed files you want to commit>`
        3. `git commit -m 'Explanation of changes you've done with these files'`
 
+    :warning: :warning: :warning:
+
+    **Please do not develop software changes on your fork's `master` branch. Be sure to follow step 4 to create a new "feature" branch, so that you can pull updates from `spacetelescope/master` into your own `origin/master` without messing up your feature branch changes.**
+
+    :warning: :warning: :warning:
+
 5. Push the branch to the GitHub repository for the personal fork - this will deliver all committed changes to the branch version on the web which makes it accessible to other team members. The following are the commands to do this:
     1. `git push origin <branchname>` for your first push, or
     2. `git push <branchname>` will also work after the first push of your branch. 
