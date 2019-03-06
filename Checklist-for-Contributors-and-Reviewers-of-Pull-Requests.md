@@ -41,6 +41,9 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 
 ## Checklist for Reviewers
 
+#### Review Timeline:
+- Will you be able to review the PR within five (5) business days? If not, please comment on the PR saying as much, so the developer knows when to expect your feedback.
+
 #### Pertaining to the pull request:
 
 - Does the PR have a concise and descriptive title?
