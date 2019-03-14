@@ -10,7 +10,7 @@ Detailed instructions for performing a release are given below.
 
 ### 1. Create a new branch for the release updates
 
-A new branch with the naming convention `release-x.y.z` should be opened, where `x.y.z` is the version number of the release (e.g. `0.16.1`).  This branch should be used for the changes described in the rest of this document.
+A new branch with the naming convention `release-x.y.z` should be opened off of the `develop` branch, where `x.y.z` is the version number of the release (e.g. `0.16.1`).  This branch should be used for the changes described in the rest of this document.
 
 ### 2. Update the version number in `setup.py`
 
