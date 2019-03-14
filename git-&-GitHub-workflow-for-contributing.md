@@ -6,6 +6,8 @@ Note that the `jwql` team employs a release-driven `git` workflow, as shown in t
 
 As such, all feature branches should be branched off of and merged back into the `develop` branch.
 
+## Contributing new features or bug fixes
+
 The first question you will have to figure out is whether you should open an issue for this update - if you think that this change will be solving a significant problem or add a significant enhancement to the project then it would be advantageous to open an issue ticket [here](https://github.com/spacetelescope/jwql/issues). This will allow both individuals and the team as a whole to keep track of the project and our progress as we go. Any appropriate individuals should be assigned to the issue, and a label(s) should be tagged.
 
 Following that, any changes that you want to eventually make to the `master` or `develop` branch should be done through the workflow where you create a fork and work on your own branch before submitting those changes to be reviewed through a pull request. Instructions on how to do those things can be found below: 
@@ -51,13 +53,23 @@ Following that, any changes that you want to eventually make to the `master` or 
 
 9. Once the pull request has been accepted and merged, you can delete your local branch with `git branch -d <branchname>`.
 
-### Keeping your fork updated
+## Making hotfixes
+
+As shown in the diagram above, sometimes hotfixes need to be made directly to `master`.  The nominal workflow for such a scenario is as follows:
+
+1. Assuming steps (1) through (3) in the previous section are completed, create a new branch named `hotfix-<description>` off of `master`, and commit any necessary changes following the workflow described in step (4) in the previous section.
+
+2. Push the hotfix branch to your personal fork, and open two pull requests for that branch: one that merges the branch into `spacetelescope:master` and one that merges the branch into `spacetelescope:develop`.
+
+3. For each of these pull requests, proceed with the nominal review & merge process as described in steps (7) through (9) in the previous section.
+
+## Keeping your fork updated
 If you wish to, you can keep a personal fork up-to-date with the `spacetelescope/jwql` fork by fetching and rebasing with the `upstream` remote:
 1. `git checkout develop`
 2. `git fetch upstream develop`
 3. `git rebase upstream/develop`
 
-### Collaborating on someone else's fork
+## Collaborating on someone else's fork
 Users can contribute to another user's personal fork by adding a `remote` that points to their fork and using the nominal forking workflow, e.g.:
 
 1. `git remote add <username> <remote URL>`
