@@ -3,7 +3,7 @@ The `jwql` team performs a software "release" at the end of each sprint.  In thi
 1. Creating a new branch for changes related to the version release procedure
 2. Updating the version number in `setup.py`
 3. Updating the `CHANGES.rst` file
-4. Opening/reviewing/merging a pull requests with the release procedure changes
+4. Opening/reviewing/merging pull requests with the release procedure changes
 5. Creating of a new tag/release on GitHub
 
 Detailed instructions for performing a release are given below.
@@ -20,9 +20,9 @@ The `VERSION` variable in `setup.py` should be updated to the new version number
 
 In `CHANGES.rst`, write a concise but detailed description of all of the notable changes that have occurred since the last release.
 
-### 4. Open/review/merge a pull requests with the release procedure changes
+### 4. Open/review/merge pull requests with the release procedure changes
 
-Once you've committed the changes from (2), (3), and (4) in your branch, push your branch to GitHub, open two pull request: one that points to `master`, and one that points to `develop`.  Assign reviewers.  Either you or the reviewer should eventually merge these pull requests.
+Once you've committed the changes from (2), (3), and (4) in your branch, push your branch to GitHub, open two pull requests: one that points to `master`, and one that points to `develop`.  Assign reviewers.  Either you or the reviewer should eventually merge these pull requests.
 
 ### 5. Create a new tag/release on GitHub
 
