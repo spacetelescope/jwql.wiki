@@ -1,4 +1,10 @@
-The best method for contributing software to the `jwql` project is a workflow that involves forking the `jwql` repository, developing changes on "feature" branches, and opening pull requests through GitHub.  
+The best method for contributing software to the `jwql` project is a workflow that involves forking the `jwql` repository, developing changes on "feature" branches, and opening pull requests through GitHub. 
+
+Note that the `jwql` team employs a release-driven `git` workflow, as shown in the following diagram:
+
+ ![git-release-workflow](https://user-images.githubusercontent.com/2250769/52745976-76798080-2fae-11e9-98ed-142d3dac2611.png)
+
+As such, all feature branches should be branched off of and merged back into the `develop` branch.
 
 The first question you will have to figure out is whether you should open an issue for this update - if you think that this change will be solving a significant problem or add a significant enhancement to the project then it would be advantageous to open an issue ticket [here](https://github.com/spacetelescope/jwql/issues). This will allow both individuals and the team as a whole to keep track of the project and our progress as we go. Any appropriate individuals should be assigned to the issue, and a label(s) should be tagged.
 
