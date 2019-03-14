@@ -35,7 +35,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the PR link to and close the relevant issue?
    - Pro tip: Including "Closes #n" in a PR will automatically close that issue when the PR is merged.
 - Does the PR have a sufficient description as to make it clear what the reasons for the changes are?
-- Is the PR merging into `upstream/master` from `user/branchname`?
+- Is the PR merging into `upstream/develop` from `user/branchname`?
 - Are you listed as an assignee to the PR?
 - Does the PR have proper labels?
 
@@ -48,7 +48,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 
 - Does the PR have a concise and descriptive title?
 - Does the PR have a sufficient description as to make it clear what the reasons for the changes are?
-- Is the PR merging into `upstream/master` from `user/branchname`?
+- Is the PR merging into `upstream/develop` from `user/branchname`?
 - Does the PR have at least one assignee?
 - Does the PR have proper labels?
 - Is the PR no longer a work in progress?
