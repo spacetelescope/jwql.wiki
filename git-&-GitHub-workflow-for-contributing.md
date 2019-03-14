@@ -1,4 +1,4 @@
-The best method for contributing software to the `jwql` project is a workflow that involves forking the `jwql` repository, developing changes on personal branches, and opening pull requests through GitHub.  
+The best method for contributing software to the `jwql` project is a workflow that involves forking the `jwql` repository, developing changes on "feature" branches, and opening pull requests through GitHub.  
 
 The first question you will have to figure out is whether you should open an issue for this update - if you think that this change will be solving a significant problem or add a significant enhancement to the project then it would be advantageous to open an issue ticket [here](https://github.com/spacetelescope/jwql/issues). This will allow both individuals and the team as a whole to keep track of the project and our progress as we go. Any appropriate individuals should be assigned to the issue, and a label(s) should be tagged.
 
@@ -18,7 +18,7 @@ Following that, any changes that you want to eventually make to the `master` or 
 
     Note that this only has to be done once.
 
-4. Create a branch on the cloned personal fork to develop software changes on.  Branch names should be short but descriptive (e.g. `new-database-table` or `fix-ingest-algorithm`) and not too generic (e.g. `bug-fix`).  Also consistent use of hyphens is encouraged.
+4. Create a "feature" branch off of the `develop` branch on the cloned personal fork to develop software changes on.  Branch names should be short but descriptive (e.g. `new-database-table` or `fix-dark-monitor`) and not too generic (e.g. `bug-fix`, `updates`).  Also consistent use of hyphens is encouraged.
     1. `git branch <branchname>` - you only need to do this when you first create your branch. 
     2. `git checkout <branchname>` - you can use this command to switch back and forth between existing branches.
     3. Perform local software changes using the nominal `git add`/`git commit -m` cycle. 
@@ -32,13 +32,13 @@ Following that, any changes that you want to eventually make to the `master` or 
 
     :warning: :warning: :warning:
 
-5. Push the branch to the GitHub repository for the personal fork - this will deliver all committed changes to the branch version on the web which makes it accessible to other team members. The following are the commands to do this:
+5. Push the feature branch to the GitHub repository for the personal fork - this will deliver all committed changes to the branch version on the web which makes it accessible to other team members. The following are the commands to do this:
     1. `git push origin <branchname>` for your first push, or
     2. `git push <branchname>` will also work after the first push of your branch. 
 
 6. On the `spacetelescope` `jwql` [GitHub repository](https://github.com/spacetelescope/jwql), create a pull request - there is a button for that on the previous linked page.  You will want to set the base fork pointing to `spacetelescope:develop` and the `head` fork pointing to the branch on your personal fork (i.e. `username:branchname`).  Note that if the branch is still under heavy development, you can put `WIP:` at the beginning of the pull request title to signify that the pull request is still a work in progress (i.e. `WIP: Example Pull Request Title`).  Not until the `WIP:` tag is explicitly removed will the pull request be deemed 'mergable'. 
 
-7. Assign the pull request a reviewer, selecting a member of the `jwql` team (preferably @bourque or @saogaz).  They will review your pull request and either accept the request and merge, or ask for additional changes.
+7. Assign the pull request a reviewer, selecting a member of the `jwql` team (preferably @bourque or @laurenmarietta).  They will review your pull request and either accept the request and merge, or ask for additional changes.
 
 8. Iterate with your reviewer(s) on additional changes if necessary. This will involve addressing any comments on your pull request which can be found on this [webpage](https://github.com/spacetelescope/jwql/pulls). 
 *You may end up iterating over steps 4.ii, 4.iii and 5.ii several times while working with your reviewer - do not despair.* 
