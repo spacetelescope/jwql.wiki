@@ -5,9 +5,9 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 ## Checklist of Contributors
 
 #### Pertaining to the code:
-- Does the code conform to the [`jwql` Style Guide](https://github.com/spacetelescope/jwql/blob/master/style_guide/style_guide.md)?
-    - Use a linter like `pylint` to check for proper formatting.
 - Is any of the code functionality already available via native or third-party python libraries?
+- Does the code conform to the [`jwql` Style Guide](https://github.com/spacetelescope/jwql/blob/master/style_guide/style_guide.md)?
+    - Use a linter like `pylint`, `pydocstyle`, `pycodestyle`, `flake8`, or `pep8` to check for proper formatting.
 - Does the code execute successfully?
     - Check that the existing test suite passes.
     - Check that any newly added functionality runs without errors.
@@ -16,7 +16,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
     - Include docstrings for all new modules, classes, and functions.
     - Include in-line comments to provide necessary context
 - Have all debugging print statements been removed?
-- Does the code make use of the `logging` module to document its processes?
+- When applicable (e.g. in a monitoring script), does the code make use of the `logging` module to document its processes?
 - Does the code make use of the `config.json` file to hide any sensitive data?  See the [wiki](https://github.com/spacetelescope/jwql/wiki/Config-file) for instructions.
 - Does the code contain sufficient exception handling?
 - Does the code contain no deprecation warnings?
@@ -64,4 +64,4 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the PR contain any necessary additions/changes to `docs/source/*.rst` files?
 - Does the PR include any necessary new dependencies or dependency updates?
 - Does the PR include any necessary unit tests?
-- Does the code work as intended when testing in the production environment?
+- Does the code work as intended when testing locally?
