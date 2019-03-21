@@ -12,7 +12,7 @@ The following information will be tracked in the log file:
 
 # How do I use it? 
 
-At the top of your script you will need to import the various logging functions like thus: 
+At the top of your script you will need to import the various logging functions like this: 
 ```
 import logging
 from jwql.logging.logging_functions import configure_logging
