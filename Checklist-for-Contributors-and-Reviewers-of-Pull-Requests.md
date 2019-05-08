@@ -23,7 +23,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the code include all necessary additions/changes to jwql.readthedocs.io (via `docs/source/*.rst` files)? See the [wiki](https://github.com/spacetelescope/jwql/wiki/Adding-Sphinx-API-Documentation) for instructions.
 - Does the code include all necessary new dependencies or dependency updates?
     - Update `requirements.txt`
-    - Update `environment.yml`
+    - Update `environment_python_3_5.yml` and `environment_python_3_6.yml`
     - Update `setup.py` (only for any major new dependencies, and keep version requirements broad)
 - Does the code include all necessary unit tests?
     - To see where unit tests may be lacking, check out a coverage report:
