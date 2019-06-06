@@ -19,4 +19,6 @@ When logged in as the admin account on the `jwql` development server, the `super
 
 The clone of the `jwql` repository that is used to render the website is located in `~/var/lib/jwql/jwql/`.  This clone should always be set on the latest version of the `master` branch.  The `jwql` dev server has a `cron` job that pulls in any latest changes to this clone every 5 minutes.
 
-The configuration file for `nginx` is located at `/etc/nginx/conf.d/jwql.conf`
+Important locations:
+- The configuration file for `nginx` is located at `/etc/nginx/conf.d/jwql.conf`
+- The configuration for `supervisord` is located at `/etc/systemd/system/jwql.service`
