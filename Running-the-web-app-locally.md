@@ -21,3 +21,11 @@ Follow these steps to get a local server session running:
     ```
 
 1. View the web app in your browser: http://127.0.0.1:8000
+
+Expert Shortcut
+---------------
+If you're not thrilled about having to do this every time you want to launch the website, you can add the following alias to your `~/.bash_profile` (be sure to update the path to your JWQL repo):
+```bash
+alias launch_jwql='source activate jwql; python /path/to/repo/jwql/jwql/website/manage.py runserver'
+```
+Then, to launch the web app, just type `launch_jwql` in any terminal window. Voilá!
