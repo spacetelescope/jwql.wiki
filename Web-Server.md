@@ -1,6 +1,6 @@
 The `jwql` web application development server is configured using the following technologies:
 
-- A UNIX virtual machine (the `jwql` development server)
+- A Linux virtual machine (the `jwql` development server)
 - A `nginx` web server
 - The `gunicorn` Python Web Server Gateway Interface (WSGI) HTTP server
 - The `supervisord` process control manager
