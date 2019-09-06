@@ -1,4 +1,4 @@
-The `jwql` web application is configured using the following technologies:
+The `jwql` web application development server is configured using the following technologies:
 
 - A UNIX virtual machine (the `jwql` development server)
 - A `nginx` web server
