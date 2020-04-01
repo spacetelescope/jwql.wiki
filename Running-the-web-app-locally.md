@@ -8,19 +8,29 @@ Follow these steps to get a local server session running:
     source activate jwql
     ```
 
-1. Navigate to the website directory: 
+2. Navigate to the website directory: 
 
     ```bash
     cd jwql/website/
     ```
 
-1. Start a local server to run the web app:
+3. If you have not done so already, create appropriate symbolic links that point to static contents located in central storage:
+
+    ```bash
+    ln -s <path_to_filesystem> apps/jwql/static/filesystem
+    ln -s <path_to_thumbails> apps/jwql/static/thumbnails
+    ln -s <path_to_preview_images> apps/jwql/static/preview_images
+    ```
+
+    You can ask a JWQL team member for the appropriate paths.
+
+4. Start a local server to run the web app:
 
     ```bash
     python manage.py runserver
     ```
 
-1. View the web app in your browser: http://127.0.0.1:8000
+5. View the web app in your browser: http://127.0.0.1:8000
 
 Expert Shortcut
 ---------------
