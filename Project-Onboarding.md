@@ -28,3 +28,5 @@ Additionally, for those members aiming to contribute to a certain aspect of the 
 - Add the new member to the `jwql` innerspace space
 - Ask ITSD to add the new member to the `jwql_dev` unix group
 - Ask ITSD to add the new member to the list of sudo-ers for the `jwql` service account on the dev, test, and production servers (if necessary)
+- Provide the new member with the paths to the filesystem, preview images, and thumbnails on central storage (for creating the necessary symbolic links for running the web app locally)
+- Provide the new member with a copy of the `config.json` file.
