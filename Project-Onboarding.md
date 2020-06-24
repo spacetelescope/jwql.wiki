@@ -21,3 +21,10 @@ Additionally, for those members aiming to contribute to a certain aspect of the 
     - Check out the [`monitor_template.py` module](https://github.com/spacetelescope/jwql/blob/develop/jwql/utils/monitor_template.py)
     - Review the [instrument monitoring overview innerspace page](https://innerspace.stsci.edu/plugins/servlet/samlsso?redirectTo=%2Fpages%2Fviewpage.action%3FspaceKey%3DJWQLPROJ%26title%3DInstrument%2BMonitor%2BOverview)
     - Become familiar with how to [perform logging](https://github.com/spacetelescope/jwql/wiki/JWQL-Logging-Function:-The-Why's-and-The-How)
+
+#### For JWQL Administrators:
+
+- Add the new member as a collaborator to the `jwql` repository on GitHub
+- Add the new member to the `jwql` innerspace space
+- Ask ITSD to add the new member to the `jwql_dev` unix group
+- Ask ITSD to add the new member to the list of sudo-ers for the `jwql` service account on the dev, test, and production servers (if necessary)
