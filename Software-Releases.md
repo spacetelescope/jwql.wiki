@@ -18,7 +18,7 @@ The `VERSION` variable in `setup.py` should be updated to the new version number
 
 ### 3. Update the `CHANGES.rst` file
 
-In `CHANGES.rst`, write a concise but detailed description of all of the notable changes that have occurred since the last release.
+In `CHANGES.rst`, write a concise but detailed description of all of the notable changes that have occurred since the last release. One way to acquire this information is to scroll through the commit history of the project on GitHub, and look for commits in which a pull request was merged.
 
 ### 4. Open/review/merge pull requests with the release procedure changes
 
