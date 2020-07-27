@@ -34,6 +34,7 @@ These changes to the repository should be committed and pushed as part of the pu
 Once you edit the `.rst` files, you will probably want to see what they would look like integrated into the documentation. You can build and view the docs locally with the following commands:
 ```bash
 cd jwql/docs/
+export DJANGO_SETTINGS_MODULE=jwql.website.jwql_proj.settings
 make html
 open build/html/index.html
 ```
