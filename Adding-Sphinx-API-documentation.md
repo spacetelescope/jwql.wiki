@@ -53,6 +53,6 @@ git pull origin <my_branch>
 git push upstream test-readthedocs
 ```
 
-You may also have to do a `git fetch upstream` first and ensure that you have a remote called `upstream` that points to `spacetelescope/jwql` (you can check this with `git remote -v`). You may also have to try `git push upstream -f test-readthedocs` if the regular command does not work.
+You may also have to do a `git fetch upstream` first and ensure that you have a remote called `upstream` that points to `spacetelescope/jwql` (you can check this with `git remote -v`). If the regular command does not work, you may also have to try `git push upstream -f test-readthedocs`.
 
 Once the ReadTheDocs pages build successfully, you can push your changes to the JWQL development branch.
