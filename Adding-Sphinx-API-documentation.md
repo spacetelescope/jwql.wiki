@@ -47,7 +47,8 @@ To do this, you'll need to make a [ReadTheDocs](https://readthedocs.org/) accoun
 
 In order to make changes to the `test-readthedocs` branch, you can push your local fork changes directly to the branch without the review process needed for the `develop` branch. Do this with the following commands:
 
-```git checkout test-readthedocs
+```
+git checkout test-readthedocs
 git pull origin <my_branch>
 git push upstream test-readthedocs
 ```
