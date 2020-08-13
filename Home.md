@@ -12,6 +12,7 @@
 - [Adding Sphinx API Documentation](Adding-Sphinx-API-Documentation)
 - [Software Releases](Software-Releases)
 - [Checklist for Contributors and Reviewers of Pull Requests](Checklist-for-Contributors-and-Reviewers-of-Pull-Requests)
+- [Executing Unit Tests Locally](Executing-Unit-Tests-Locally)
 
 ### JWQL Web Application
 - [Web Application](Web-Application)
