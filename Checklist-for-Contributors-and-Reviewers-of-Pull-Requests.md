@@ -70,3 +70,4 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the PR include any necessary new dependencies or dependency updates?
 - Does the PR include any necessary unit tests?
 - Does the code work as intended when testing locally?
+- Does the `jwql` test suite all pass when testing locally?
