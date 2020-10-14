@@ -12,10 +12,10 @@ To see how all of these technologies work together to produce a usable web appli
 
 When logged in as the admin account on the `jwql` development server, the `supervisord` process that runs the web server can be viewed/started/stopped/restarted via the following commands,
 
-- `sudo ~/bin/supervisorctl status jwql.service`
-- `sudo ~/bin/supervisorctl start jwql.service`
-- `sudo ~/bin/supervisorctl stop jwql.service`
-- `sudo ~/bin/supervisorctl restart jwql.service`
+- `sudo ~/bin/systemctl status jwql.service`
+- `sudo ~/bin/systemctl start jwql.service`
+- `sudo ~/bin/systemctl stop jwql.service`
+- `sudo ~/bin/systemctl restart jwql.service`
 
 The clone of the `jwql` repository that is used to render the website is located in `~/var/lib/jwql/jwql/`.  This clone should always be set on the latest version of the `master` branch.  The `jwql` dev server has a `cron` job that pulls in any latest changes to this clone every 5 minutes.
 
