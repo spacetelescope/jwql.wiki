@@ -10,7 +10,7 @@ To see how all of these technologies work together to produce a usable web appli
 
 ![](https://cdn-images-1.medium.com/max/1600/1*juclx3Odrx4c8oUu50dvlQ.png)
 
-When logged in as the admin account on the `jwql` development server, the `supervisord` process that runs the web server can be viewed/started/stopped/restarted via the following commands,
+When logged in to your personal account on the `jwql` development server, the `supervisord` process that runs the web server can be viewed/started/stopped/restarted via the following commands,
 
 - `sudo ~/bin/systemctl status jwql.service`
 - `sudo ~/bin/systemctl start jwql.service`
