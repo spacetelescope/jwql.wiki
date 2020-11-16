@@ -15,19 +15,28 @@ print(jwql.__path__)
 {
     "admin_account" : "",
     "auth_mast" : "",
-    "connection_string" : "postgresql+psycopg2://username:password@host:port/dbname",
     "client_id" : "",
     "client_secret" : "",
-    "filesystem" : "/path/to/filesystem/",
-    "jwql_dir" : "/path/to/jwql/",
-    "log_dir" : "/path/to/logs/",
+    "connection_string" : "",
+    "cores" : 4,
+    "database" : {
+        "engine" : "",
+        "name" : "",
+        "user" : "",
+        "password" : "",
+        "host" : "",
+        "port" : ""
+    },
+    "jwql_dir" : "",
+    "log_dir" : "",
     "mast_token" : "",
-    "outputs" : "/path/to/outputs/",
-    "preview_image_filesystem" : "/path/to/preview_images/",
-    "setup_file" : "/path/to/jwql/setup.py",
-    "test_data" : "/path/esto/test_data/",
-    "test_dir" : "/path/to/test/",
-    "thumbnail_filesystem" : "/path/to/thumbnails/"
+    "outputs" : "",
+    "preview_image_filesystem" : "",
+    "filesystem" : "",
+    "setup_file" : "",
+    "test_data" : "",
+    "test_dir" : "",
+    "thumbnail_filesystem" : ""
 }
 ```
 
