@@ -14,7 +14,7 @@ Make sure that the local version of the `develop` branch is up-to-date.  A new b
 
 ### 2. Update the version number in `setup.py`
 
-The `version` variable in the `setup()` function in `setup.py` should be updated to the new version number, using the `x.y.z` convention.
+The `VERSION` variable in `setup.py` should be updated to the new version number, using the `x.y.z` convention.
 
 ### 3. Update the `CHANGES.rst` file
 
