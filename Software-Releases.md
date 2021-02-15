@@ -14,7 +14,7 @@ Make sure that the local version of the `develop` branch is up-to-date.  A new b
 
 ### 2. Update the version number in `setup.py`
 
-The `VERSION` variable in `setup.py` should be updated to the new version number, using the `x.y.z` convention.
+The `version` variable in the `setup()` function in `setup.py` should be updated to the new version number, using the `x.y.z` convention.
 
 ### 3. Update the `CHANGES.rst` file
 
@@ -22,8 +22,8 @@ In `CHANGES.rst`, write a concise but detailed description of all of the notable
 
 ### 4. Open/review/merge pull requests with the release procedure changes
 
-Once you've committed the changes from (2), (3), and (4) in your branch, push your branch to GitHub using the `upstream` remote, open two pull requests: one that points to `master`, and one that points to `develop`.  Assign reviewers.  Either you or the reviewer should eventually merge these pull requests.
+Once you've committed the changes from (2), (3), and (4) in your branch, push your branch to GitHub using the `upstream` remote, open two pull requests: one that points to `master` with the title "Release <version> [master]", and one that points to `develop` with the title "Release <version> [develop].  Assign reviewers.  Either you or the reviewer should eventually merge these pull requests.
 
 ### 5. Create a new tag/release on GitHub
 
-Once the pull request into `master` from (5) has been merged, click on the `releases` button on the main page of the `jwql` repository, then hit the `Draft a new release` button.  The `Tag version` should be the version number of the release, the `Target` should be `master`, the `Release title` should (also) be the version number of the release, and the `Description` should match that of the changelog entry in (4).  Once all of that information is added, hit the big green `Publish release` button.
+Once the pull request into `master` from (5) has been merged, click on the `releases` button on the main page of the `exoctk` repository, then hit the `Draft a new release` button.  The `Tag version` should be the version number of the release, the `Target` should be `master`, the `Release title` should (also) be the version number of the release, and the `Description` should match that of the changelog entry in (4).  Once all of that information is added, hit the big green `Publish release` button.
