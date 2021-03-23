@@ -14,7 +14,6 @@
 - [Executing Unit Tests Locally](Executing-Unit-Tests-Locally)
 
 ### JWQL Web Application
-- [Web Application](Web-Application)
 - [Running the Web App Locally](Running-the-web-app-locally)
 - [For New Developers: the `webpage-template` Branch](https://github.com/spacetelescope/jwql/blob/webpage-template/WEBPAGE_TEMPLATE.md)
 - [Web Server](Web-Server)
