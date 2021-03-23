@@ -10,7 +10,7 @@ As such, all feature branches should be branched off of and merged back into the
 
 The first question you will have to figure out is whether you should open an issue for this update - if you think that this change will be solving a significant problem or add a significant enhancement to the project then it would be advantageous to open an issue ticket [here](https://github.com/spacetelescope/jwql/issues). This will allow both individuals and the team as a whole to keep track of the project and our progress as we go. Any appropriate individuals should be assigned to the issue, and a label(s) should be tagged.
 
-Following that, any changes that you want to eventually make to the `master` or `develop` branch should be done through the workflow where you create a fork and work on your own branch before submitting those changes to be reviewed through a pull request. Instructions on how to do those things can be found below.  Note that these instructions are for interacting with git through the command line, however, there are alternatives with graphical user interfaces such as [sourcetree](https://www.sourcetreeapp.com/).  
+Following that, any changes that you want to eventually make to the `main` or `develop` branch should be done through the workflow where you create a fork and work on your own branch before submitting those changes to be reviewed through a pull request. Instructions on how to do those things can be found below.  Note that these instructions are for interacting with git through the command line, however, there are alternatives with graphical user interfaces such as [sourcetree](https://www.sourcetreeapp.com/).  
 
 1. Create a personal fork of the `jwql` repository by visiting the [`spacetelescope` repository](https://github.com/spacetelescope/jwql) and clicking the `Fork` button.  Note that this only has to be done once.
 
@@ -55,11 +55,11 @@ Following that, any changes that you want to eventually make to the `master` or 
 
 ## Making hotfixes
 
-As shown in the diagram above, sometimes hotfixes need to be made directly to `master`.  The nominal workflow for such a scenario is as follows:
+As shown in the diagram above, sometimes hotfixes need to be made directly to `main`.  The nominal workflow for such a scenario is as follows:
 
-1. Assuming steps (1) through (3) in the previous section are completed, create a new branch named `hotfix-<description>` off of `master`, and commit any necessary changes following the workflow described in step (4) in the previous section.
+1. Assuming steps (1) through (3) in the previous section are completed, create a new branch named `hotfix-<description>` off of `main`, and commit any necessary changes following the workflow described in step (4) in the previous section.
 
-2. Push the hotfix branch to your personal fork, and open two pull requests for that branch: one that merges the branch into `spacetelescope:master` and one that merges the branch into `spacetelescope:develop`.
+2. Push the hotfix branch to your personal fork, and open two pull requests for that branch: one that merges the branch into `spacetelescope:main` and one that merges the branch into `spacetelescope:develop`.
 
 3. For each of these pull requests, proceed with the nominal review & merge process as described in steps (7) through (9) in the previous section.
 
