@@ -1,4 +1,0 @@
-* **Conventions for JWST instrument names and program identifier**: 
-We should agree on how we refer to JWST instrument names (e.g. 'nircam' vs 'NIRCAM' vs 'NIRCam') and program IDs (e.g. string versus int) in the jwql code.
-* **Include mission/telescope identefier in databases and project structure**:
-I believe it is essential for the long-term use of jwql to attach a mission-level label to JWST products. Instead of looking for NIRCam products, one would query for JWST+NIRCam products. This is a minor change at this stage of the project and may pay off in the future. An example would be the Kepler and K2 missions.
