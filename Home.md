@@ -2,7 +2,6 @@
 
 ### Getting Started
 - [Project Onboarding](Project-Onboarding)
-- [Environment Installation](Environment-Installation)
 - [`git` and GitHub workflow for contributing](git-&-GitHub-workflow-for-contributing)
 - [Configuration File](Config-file)
 
