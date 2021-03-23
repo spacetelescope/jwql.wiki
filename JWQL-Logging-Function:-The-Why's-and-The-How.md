@@ -64,11 +64,11 @@ logging.info('Finished with the list')
 
 
 # Where will I find my log files? 
-The log files will be available in the `jwql` central storage area under `/logs/<prod_or_dev>/<module>/<module_log_filename>`.  The `prod/` directory stores logs for modules executed in production, while the `dev/` directory stores logs from modules executed from your personal account. 
+The log files will be available in the `jwql` central storage area under `/logs/<|dev|test|ops>/<module>/<module_log_filename>`.
 
 
 # Why isn't it working? Some basic trouble-shooting:
-1. Does your module have a folder in `/logs/dev/` or `/logs/prod/`? Are the permissions for that folder open? 
+1. Does your module have a folder in `/logs/dev|test|ops/`? Are the permissions for that folder open? 
 
 2. Did you place the decorators in the proper location? They need to be attached to your main function that runs your script by being place just above that. 
 
