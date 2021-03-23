@@ -7,6 +7,7 @@
 
 ### Resources for Developers
 - [Style Guide](Style-Guide)
+- [Using the JWQL dev, test, and ops servers](Using-the-JWQL-dev-test-and-ops-servers)
 - [Logging](https://github.com/spacetelescope/jwql/wiki/JWQL-Logging-Function:-The-Why's-and-The-How)
 - [Adding Sphinx API Documentation](Adding-Sphinx-API-Documentation)
 - [Software Releases](Software-Releases)
@@ -21,4 +22,3 @@
 
 ### Other Resources
 - [Useful Links](Useful-Links)
-- [Suggestions and discussion items](Suggestions-and-discussion-items)
