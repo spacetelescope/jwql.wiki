@@ -1,1 +1,1 @@
-![The `dev`, `test`, and `ops` workflow](https://i.imgur.com/gkygs0U.png | width=250)
+<img width="20000" alt="The `dev`, `test`, and `ops` workflow" src="https://i.imgur.com/gkygs0U.png">
