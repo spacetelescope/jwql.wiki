@@ -1,1 +1,1 @@
-![](https://imgur.com/gkygs0U)
+![The `dev`, `test`, and `ops` workflow](https://i.imgur.com/gkygs0U.png)
