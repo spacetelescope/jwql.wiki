@@ -1,1 +1,1 @@
-<img width="20000" alt="The `dev`, `test`, and `ops` workflow" src="https://i.imgur.com/gkygs0U.png">
+<img width="2000" alt="The `dev`, `test`, and `ops` workflow" src="https://i.imgur.com/gkygs0U.png">
