@@ -11,6 +11,7 @@
 - [Logging](https://github.com/spacetelescope/jwql/wiki/JWQL-Logging-Function:-The-Why's-and-The-How)
 - [Adding Sphinx API Documentation](Adding-Sphinx-API-Documentation)
 - [Software Releases](Software-Releases)
+- [Dependency Updates](https://github.com/spacetelescope/jwql/wiki/Dependency-Updates)
 - [Checklist for Contributors and Reviewers of Pull Requests](Checklist-for-Contributors-and-Reviewers-of-Pull-Requests)
 - [Executing Unit Tests Locally](Executing-Unit-Tests-Locally)
 
