@@ -1,6 +1,6 @@
 This wiki page describes how to update the JWQL repository with dependency updates provided by `pyup`.
 
-On the first day of each month, the `pyup` tool automatically opens up a new pull request in the `jwql` repository with suggested dependency updates.  Since `pyup` only works on `requirements.txt` files and not `conda` environment files (see the currently open [GitHub issue about this](https://github.com/pyupio/pyup/issues/322)), someone must manually so into that branch/pull request and update the appropriate environment files.  The files of interest are:
+On the first day of each month, the `pyup` tool automatically opens up a new pull request in the `jwql` repository with suggested dependency updates.  Since `pyup` only works on `requirements.txt` files and not `conda` environment files (see the currently open [GitHub issue about this](https://github.com/pyupio/pyup/issues/322)), someone must manually go into that branch/pull request and update the appropriate environment files.  The files of interest are:
 
 - `environment_python_3_7.yml`
 - `environment_python_3_8.yml`
