@@ -21,7 +21,7 @@ The `pyup` tool opens the PR on a branch called `pyup/scheduled-update-YYYY-MM-D
 
 ### Check which dependency updates are actually updated in `conda`, update the `conda` environment files/`requirements.txt` file as necessary
 
-Some updates that `pyup` suggests may not yet be available in `conda` yet, and thus should not be update in the environment/requirements files.  To check this, initialize the `jwql-3.7` `conda` environment (this assumes you have done something like `conda env create --name=jwql-3.7 --file=environment_python_3_7.yml`), and try to `conda install <dependency>` for each suggested dependency.  If `conda` does indeed install an update, make the appropriate update to the corresponding `environment_python_3_7.yml` file.  If `conda` cannot find the updated dependency, do not make any changes to the `conda` environment files, and revert the dependency in the `requirement.txt` file back to what it was before.
+Some updates that `pyup` suggests may not yet be available in `conda` yet, and thus should not be update in the environment/requirements files.  To check this, initialize the `jwql-3.7` `conda` environment (this assumes you have done something like `conda env create --name=jwql-3.7 --file=environment_python_3_7.yml`), and try to `conda install <dependency>` for each suggested dependency.  If `conda` does indeed install an update, make the appropriate update to the corresponding `environment_python_3_7.yml` file.  If `conda` cannot find the updated dependency, do not make any changes to the `conda` environment files, and revert the dependency in the `requirements.txt` file back to what it was before.
 
 Repeat this process for the Python 3.8 environment too.
 
