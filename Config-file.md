@@ -8,7 +8,7 @@ import jwql
 print(jwql.__path__)
 ```
 
-3. Navigate to the `jwql/` directory of where the package is installed.
+3. Navigate to the `jwql/` directory of where the package is installed (note: go to `jwql/`, rather than `jwql/jwql/`).
 4. A file called `example_config.json` already exists. It is named as such to help avoid accidentally committing a complete configuration file with sensitive information to the repository. Make a copy of this called `config.json` and save the file. The file should look like the template below.
 
 ```
