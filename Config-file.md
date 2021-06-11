@@ -1,15 +1,8 @@
 In order to avoid hard coding commonly used data, or data that may be a security risk (such as filepaths, instrument configurations, etc.), the `jwql` application employs a configuration file to store such information.  The `jwql` code expects this config file to be named `config.json`, and to be placed within the main directory in individual clones of the `jwql` repository.  This can be achieved by the following:
 
 1. If you have not yet done so, install the `jwql` package.  See [the installation instructions](https://github.com/spacetelescope/jwql/blob/master/README.md) for further details.
-2. Determine the installation location of the package.  You can do this through Python via:
-
-```python
-import jwql
-print(jwql.__path__)
-```
-
-3. Navigate to the `jwql/` directory of where the package is installed (note: go to `jwql/`, rather than `jwql/jwql/`).
-4. A file called `example_config.json` already exists. It is named as such to help avoid accidentally committing a complete configuration file with sensitive information to the repository. Make a copy of this called `config.json` and save the file. The file should look like the template below.
+2. Navigate to the `jwql/` directory of where the package is installed (note: go to `jwql/`, rather than `jwql/jwql/`).
+3. A file called `example_config.json` already exists. It is named as such to help avoid accidentally committing a complete configuration file with sensitive information to the repository. Make a copy of this called `config.json` and save the file. The file should look like the template below.
 
 ```
 {
