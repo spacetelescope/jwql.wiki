@@ -10,7 +10,7 @@ Below is a step-by-step procedure for processing dependencies:
 
 ### Find the `pyup` pull request and add appropriate assignees and labels.
 
-The pull request will be named something like "Scheduled monthly dependency update for <month>".  Open up the pull request on GitHub.  Add yourself as an assignee.  Add the label for "environment".
+The pull request will be named something like "Scheduled monthly dependency update for `<month>`".  Open up the pull request on GitHub.  Add yourself as an assignee.  Add the GitHub label for "environment".
 
 ### Check out the `pyup` branch to your local clone
 
