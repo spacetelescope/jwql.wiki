@@ -6,6 +6,8 @@ On the first day of each month, the `pyup` tool automatically opens up a new pul
 - `environment_python_3_8.yml`
 - `requirements.txt`
 
+Ultimately, the goal of this exercise is to (1) make sure the `requirements.txt` and `environment_python_<version>.yml` files are all in sync with each other (i.e. all have the same pinned version numbers) and (2) make sure the version numbers reflect that of the latest version available in `conda`.
+
 Below is a step-by-step procedure for processing dependencies:
 
 ### Find the `pyup` pull request and add appropriate assignees and labels.
