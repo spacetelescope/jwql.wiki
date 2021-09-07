@@ -33,7 +33,7 @@ Once you have finished identifying all of the dependency updates and have update
 
 ### Ensure the GitHub Actions builds pass
 
-Updating the pull request will trigger new GitHub action builds.  Make sure that the changes you (and `pyup`) have made to the environment/requirement files result in a successful build of the GitHub Actions CI workflow.  If the build fail, make any appropriate changes to the files until they pass.
+Updating the pull request will trigger new GitHub action builds.  Make sure that the changes you (and `pyup`) have made to the environment/requirement files result in a successful build of the GitHub Actions CI workflow.  If the build fails, make any appropriate changes to the files until they pass.
 
 ### Assign a reviewer and (eventually) merge
 
