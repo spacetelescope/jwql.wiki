@@ -29,7 +29,11 @@ Repeat this process for the Python 3.8 environment too.
 
 ### Commit the changes to the environment/requirement files, push back to `upstream`
 
-Once you have finished identifying all of the dependency updates and have updated the `conda` environment files and `requirements.txt` file, commit those changes to the branch, and push the branch back to `upstream`.  This will automatically update the pull request.
+Once you have finished identifying all of the dependency updates and have updated the `conda` environment files and `requirements.txt` file, commit those changes to the branch, and push the branch back to `upstream` using e.g.:
+
+- 'git push upstream pyup/scheduled-update-YYYY-MM-DD'
+
+  This will automatically update the pull request.
 
 ### Ensure the GitHub Actions builds pass
 
