@@ -22,15 +22,15 @@ In `CHANGES.rst`, write a concise but detailed description of all of the notable
 
 ### 4. Open/review/merge pull requests with the release procedure changes
 
-Once you've committed the changes from (2), (3), and (4) in your branch, push your branch to GitHub using the `upstream` remote, open two pull requests: one that points to `main` with the title "Release <version> [main]", and one that points to `develop` with the title "Release <version> [develop].  Assign reviewers.  Either you or the reviewer should eventually merge these pull requests.
+Once you've committed the changes from (2) and (3) in your branch, push your branch to GitHub using the `upstream` remote, open two pull requests: one that points to `main` with the title "Release <version> [main]", and one that points to `develop` with the title "Release <version> [develop].  Assign reviewers.  Either you or the reviewer should eventually merge these pull requests.
 
 ### 5. Create a new tag/release on GitHub
 
-Once the pull request into `main` from (5) has been merged, click on the `releases` button on the main page of the `jwql` repository, then hit the `Draft a new release` button.  The `Tag version` should be the version number of the release, the `Target` should be `main`, the `Release title` should (also) be the version number of the release, and the `Description` should match that of the changelog entry in (4).  Once all of that information is added, hit the big green `Publish release` button.
+Once the pull request into `main` from (4) has been merged, click on the `releases` button on the main page of the `jwql` repository, then hit the `Draft a new release` button.  The `Tag version` should be the version number of the release, the `Target` should be `main`, the `Release title` should (also) be the version number of the release, and the `Description` should match that of the changelog entry in (3).  Once all of that information is added, hit the big green `Publish release` button.
 
 ### 6. Upload the newly created tag/release to PyPI
 
-Once the new tag/release has been created, make a local copy of the tag with `git checkout tags/<tag> -b <branchname>` (e.g. `git checkout tags/1.0.0 -b 1.0.0`).  While on this branch, create a distribution and upload it to the JWQL PyPI project (note that you will have to be an owner of the PyPI project to do this):
+Once the new tag/release has been created, pull in the changes from `upstream` and make a local copy of the tag with `git checkout tags/<tag> -b <branchname>` (e.g. `git checkout tags/1.0.0 -b 1.0.0`).  While on this branch, create a distribution and upload it to the JWQL PyPI project (note that you will have to be an owner of the PyPI project to do this):
 
 ```
 python setup.py sdist bdist_wheel
