@@ -20,7 +20,7 @@
 - [For New Developers: the `webpage-template` Branch](https://github.com/spacetelescope/jwql/blob/webpage-template/WEBPAGE_TEMPLATE.md)
 - [Web Server](Web-Server)
 - [Web App Testing](Web-app-testing)
-- [Engineering Database](Engineering-Database-(EDB)
+- [Engineering Database](Engineering-Database-(EDB))
 
 ### Other Resources
 - [Useful Links](Useful-Links)
