@@ -1,0 +1,1 @@
+The JWQL application uses the JWST Engineering Database (known as the "EDB") to retrieve telemetry data for JWST.  This wiki page serves as a spot for various information that may be useful for JWQL developers and/or users.
