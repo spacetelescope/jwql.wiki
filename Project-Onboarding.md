@@ -12,7 +12,7 @@ Welcome to the JWQL project!  This page serves as a one-stop-shop for links to d
 Additionally, for those members aiming to contribute to a certain aspect of the project, the following may be helpful:
 
 - Web Application:
-    - Review the [presentation on ``django`` web applications](https://github.com/spacetelescope/jwql/blob/develop/presentations/JWQL_web_app.pdf)
+    - Review the [presentation on ``django`` web applications](https://github.com/spacetelescope/jwql/blob/develop/presentations/jwql_web_app.pdf)
     - Try to get the [web app running locally](https://github.com/spacetelescope/jwql/wiki/Running-the-web-app-locally)
     - Look over materials in the [`webpage_template` branch](https://github.com/spacetelescope/jwql/blob/webpage-template/WEBPAGE_TEMPLATE.md)
 - Database:
