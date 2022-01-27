@@ -57,7 +57,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the PR have at least one assignee?
 - Does the PR have proper labels?
 - Is the PR no longer a work in progress?
-- Does the Jenkins build pass?
+- Does the CI build pass?
 
 #### Pertaining to the code:
 - Does the code conform to the [`jwql` Style Guide](https://github.com/spacetelescope/jwql/blob/master/style_guide/)?
