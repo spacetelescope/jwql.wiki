@@ -7,3 +7,5 @@ _It has been requested that you be added to the `jwql-users` Active Directory gr
 If the individual responds affirmatively, then a JWQL administrator may submit a request to ITSD to have the person added to the appropriate AD group. 
 
 Similarly, if an individual needs to be removed from the AD group, a JWQL administrator should submit a request to ITSD for this. 
+
+Once the person is added, please update the [list of authorized users](https://innerspace.stsci.edu/display/JWQLPROJ/List+of+users) accordingly
