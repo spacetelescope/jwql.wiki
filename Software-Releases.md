@@ -32,9 +32,11 @@ Once the pull request into `main` from (4) has been merged, click on the `releas
 
 Once the new tag/release has been created, pull in the changes from `upstream` (use `git fetch upstream` so that the `tags` directory will get the tag for the just-published release) and make a local copy of the tag with `git checkout tags/<tag> -b <branchname>` (e.g. `git checkout tags/1.0.0 -b 1.0.0`). So:
 
-`git fetch upstream`
-`git rebase upstream/main`
-`git checkout tags/<tag> -b <branchname>`
+```
+    git fetch upstream
+    git rebase upstream/main`
+    git checkout tags/<tag> -b <branchname>`
+```
 
 While on this branch, create a distribution and upload it to the JWQL PyPI project (note that you will have to be an owner of the PyPI project to do this):
 
