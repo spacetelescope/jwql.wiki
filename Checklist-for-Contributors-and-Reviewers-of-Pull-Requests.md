@@ -2,7 +2,7 @@ The following is a guide to be used for contributors and reviewers of `jwql` pro
 
 If the contributor and reviewer can answer "yes" to all of the following questions, then conceivably the proposed changes are acceptable and the PR can be merged.
 
-## Checklist of Contributors
+## Checklist for Contributors
 
 #### Pertaining to the code:
 - Is any of the code functionality already available via native or third-party python libraries?
@@ -31,6 +31,7 @@ If the contributor and reviewer can answer "yes" to all of the following questio
         - If you have not yet opened a PR on the `spacetelescope/jwql` repo, generate one in `pytest`: 
             - `pytest ./jwql/tests/ --self-contained-html --cov=./ --cov-report=html`
             - The coverage report can be viewed by opening `jwql/tests/htmlcov/index.html` in a browser.
+- Did you update CHANGES.rst with a summary of the code changes?
 
 
 #### Pertaining to the pull request:
@@ -71,3 +72,4 @@ If the contributor and reviewer can answer "yes" to all of the following questio
 - Does the PR include any necessary unit tests?
 - Does the code work as intended when testing locally?
 - Does the entire `jwql` test suite pass when [testing locally](https://github.com/spacetelescope/jwql/wiki/Executing-Unit-Tests-Locally)?
+- Has CHANGES.rst been updated with a summary of the changes?
