@@ -25,13 +25,20 @@ Follow these steps to get a local server session running:
 
     You can ask a JWQL team member for the appropriate paths.
 
-4. Start a local server to run the web app:
+4. Make new JWQL migrations to create Django model tables:
+
+   ```bash
+   python manage.py makemigrations jwql
+   python manage.py migrate
+   ```
+
+5. Start a local server to run the web app:
 
     ```bash
     python manage.py runserver
     ```
 
-5. View the web app in your browser: ``http://127.0.0.1:8000``
+6. View the web app in your browser: ``http://127.0.0.1:8000``
 
 Expert Shortcut
 ---------------
