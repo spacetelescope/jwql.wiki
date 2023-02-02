@@ -32,7 +32,15 @@ Follow these steps to get a local server session running:
    python manage.py migrate
    ```
 
-5. Make yourself a superuser for your local databases:
+5. Populate the tables with the available static data:
+
+   ```bash
+   python apps/jwql/archive_database_update.py
+   ```
+
+   This will take some time to run.
+
+6. Make yourself a superuser for your local databases:
 
    ```bash
    python manage.py createsuperuser
@@ -40,20 +48,24 @@ Follow these steps to get a local server session running:
 
    Enter 'admin' for the user name, your email address, and a password.
 
-6. Start a local server to run the web app:
+7. Start a local server to run the web app:
 
     ```bash
     python manage.py runserver
     ```
 
-7. View the web app in your browser: ``http://127.0.0.1:8000``
+8. View the web app in your browser: ``http://127.0.0.1:8000``. 
 
-8. View the admin interface at: ``http://127.0.0.1:8000/admin``
+   There should be thumbnails linked to proposal data and images, under the NIRCAM Archived Images link, for example.
+
+9. View the admin interface at: ``http://127.0.0.1:8000/admin``. 
+
+   The tables should be populated with the static data from central storage.
 
 
 Expert Shortcut
 ---------------
-If you're not thrilled about having to do this every time you want to launch the website, you can add the following alias to your `~/.bash_profile` (be sure to update the path to your JWQL repo):
+If you're not thrilled about having to do this every time you want to launch the website, you can add the following alias to your `~/.bash_profile` (be sure to update the version number and the path to your JWQL repo):
 ```bash
 alias launch_jwql='conda activate jwql-<version>; python /path/to/repo/jwql/jwql/website/manage.py runserver'
 ```
