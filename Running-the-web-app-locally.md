@@ -25,7 +25,7 @@ Follow these steps to get a local server session running:
 
     You can ask a JWQL team member for the appropriate paths.
 
-4. Make new JWQL migrations to create Django model tables:
+4. Make and apply new migrations for the jwql app to create Django model tables:
 
    ```bash
    python manage.py makemigrations jwql
