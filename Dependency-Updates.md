@@ -6,8 +6,10 @@ A general description of how to do a dependency update for JWQL.
 **On your local machine:**
 1. Using the environment file for the version of the environment currently running on the JWQL servers, create a copy of the environment file and remove the pinned version numbers for everything except python (and any dependencies that can't be updated to newer versions). Pin the python sub-version to be the latest release for the the python version. (e.g. python=3.9.17 in the python 3.9 env file) Do the same for requirements.txt. Then use those files to create a new environment using:
 
+```
 conda env create -n test -f <your_blank_env_file.yml>
 conda activate test
+```
 
 Note that in the final step of creating the environment, jwql will be installed. As part of this, any packages listed in pyproject.toml will be installed **via pip**. In most cases, these packages should already have been installed from the list of dependencies in the environment file. But pay attention. nodejs was a problem because only version 0.1.1 is available via pip, while much more recent versions are only available on conda. So when nodejs was in pyproject.toml, it was installed via pip while jwql was being installed. This caused the recent (conda-derived) version to be uninstalled, and the old 0.1.1 version to be installed in its place. 
 
