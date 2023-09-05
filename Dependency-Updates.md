@@ -21,6 +21,7 @@ Note that in the final step of creating the environment, jwql will be installed.
 
 5. Repeat the process for any other environment files in the repo. If there are any differences between the package versions across the supported python versions, make sure requirements.txt has versions that match the environment file for the version of python running on the servers. (i.e. JWQL currently supports python 3.9 and 3.10. But the servers are running the 3.9 environment, so requirements.txt should agree with the package versions in the 3.9 environment file.)
 
+6. In the case where you end up replacing (rather than just updating) the environment on the servers, note that you will have to manually install gunicorn on the servers. It is necessary there, but not when running locally, so we do not put it in the environment files.
 
 ## Older process starting from a pyup-initiated PR
 
