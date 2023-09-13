@@ -27,3 +27,4 @@
 
 ### Other Resources
 - [Useful Links](Useful-Links)
+- [Celery notes](Celery-notes)
