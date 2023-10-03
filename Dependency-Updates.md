@@ -17,7 +17,7 @@ Note that in the final step of creating the environment, jwql will be installed.
 
 3. Repeat steps 1 and 2 above on the dev server. Compare the resulting package versions between the local machine and the server. If any are different, you'll have to specify an upper or lower bound for the package version so that the environment file works for both server and local installations.
 
-4. On the dev server, run all of the unit tests and make sure they pass.
+4. On the dev server, run all of the unit tests and make sure they pass.  You can ignore or not run anything in `test_api_views` as the SSO layer between the user and the app will cause these tests to fail.
 
 5. Repeat the process for any other environment files in the repo. If there are any differences between the package versions across the supported python versions, make sure requirements.txt has versions that match the environment file for the version of python running on the servers. (i.e. JWQL currently supports python 3.9 and 3.10. But the servers are running the 3.9 environment, so requirements.txt should agree with the package versions in the 3.9 environment file.)
 
