@@ -5,6 +5,8 @@ The `jwql` team performs a software "release" at the end of each sprint.  In thi
 3. Updating the `CHANGES.rst` file
 4. Opening/reviewing/merging pull requests with the release procedure changes
 5. Creating of a new tag/release on GitHub
+6. Upload the newly created release to pypi
+7. Run database_interface.py
 
 Detailed instructions for performing a release are given below.
 
@@ -44,3 +46,6 @@ While on this branch, create a distribution and upload it to the JWQL PyPI proje
 python setup.py sdist bdist_wheel
 twine upload -u '<pypi_username>' -p '<pypi_password>' --repository-url https://upload.pypi.org/legacy/ --skip-existing dist/*
 ```
+
+### 7. Run database_interface.py
+This needs to be done on each server and for each generic user account. That way if anyone has added new database tables in a recent PR, those tables will be added to all copies of the databases.
